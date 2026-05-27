@@ -1,0 +1,10 @@
+# Private system output
+sample_output_raw.txt
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS/editor files
+.DS_Store
+Thumbs.db
